@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "email": "rupachasgvn@gmail.com",
+    "password": "$2a$12$2zBO6SneITIutpUT9ZQ7XestXCPhxYXsOtReVHqKaSFg7/MbEH9/u",
+    "name": "test",
+    "role": "user",
+    "createdAt": "2025-08-30T12:16:53.596Z"
+  }
+]

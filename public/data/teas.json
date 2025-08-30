@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Ilam Tea changed",
+    "description": "Premium black tea from the Ilam region with rich, full-bodied flavor",
+    "price": 25.99,
+    "category": "Black Tea",
+    "origin": "Ilam, Nepal",
+    "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&h=500&fit=crop&crop=center",
+    "stock": 50,
+    "rating": 4.8,
+    "createdAt": "2025-08-30T12:16:12.630Z"
+  },
+  {
+    "id": 2,
+    "name": "Darjeeling Green",
+    "description": "Fresh green tea with delicate flavors and subtle sweetness",
+    "price": 22.99,
+    "category": "Green Tea",
+    "origin": "Darjeeling, Nepal",
+    "imageUrl": "/teas/darjeeling-green.jpg",
+    "stock": 35,
+    "rating": 4.6,
+    "createdAt": "2025-08-30T12:16:12.630Z"
+  },
+  {
+    "id": 3,
+    "name": "Himalayan White",
+    "description": "Rare white tea from high altitudes with delicate floral notes",
+    "price": 35.99,
+    "category": "White Tea",
+    "origin": "Himalayan Region",
+    "imageUrl": "/teas/himalayan-white.jpg",
+    "stock": 20,
+    "rating": 4.9,
+    "createdAt": "2025-08-30T12:16:12.630Z"
+  },
+  {
+    "id": 4,
+    "name": "Nepal Oolong",
+    "description": "Semi-oxidized tea with complex flavors and smooth finish",
+    "price": 28.99,
+    "category": "Oolong Tea",
+    "origin": "Eastern Nepal",
+    "imageUrl": "/teas/nepal-oolong.jpg",
+    "stock": 30,
+    "rating": 4.7,
+    "createdAt": "2025-08-30T12:16:12.630Z"
+  }
+]
